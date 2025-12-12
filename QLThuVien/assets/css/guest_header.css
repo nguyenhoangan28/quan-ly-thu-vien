@@ -1,0 +1,21 @@
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/QLThuVien/assets/img/thuvien.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+.book-card {
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.book-cover {
+    height: 250px;
+    object-fit: cover;
+    background-color: #eee;
+}

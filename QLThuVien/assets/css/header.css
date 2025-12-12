@@ -1,0 +1,5 @@
+body { min-height: 100vh; background: #f4f6f9; }
+.sidebar { min-height: 100vh; background: #343a40; }
+.nav-link { color: #cfd8dc; }
+.nav-link:hover, .nav-link.active { color: #fff; background: #495057; }
+.main-content { width: 100%; padding: 20px; }
